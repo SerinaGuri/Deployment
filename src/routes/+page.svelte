@@ -8,6 +8,9 @@
         width: 100px;
         border-radius: 50px;
         background-color: orchid;
+        display: flex;
+        justify-content: center;
+        align-items: center;
 
     }
 </style>
